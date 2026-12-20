@@ -1,0 +1,16 @@
+{
+  "name": "desafio-ferias-sem-tela",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "build:dev": "vite build --mode development",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}
